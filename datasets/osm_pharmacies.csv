@@ -1,0 +1,674 @@
+osm_type;osm_id;lat;lon;name;cuisine;brand;operator;access;opening_hours;wheelchair;addr:postcode
+node;60775323;52.54074119999999;13.4866016;Reichenberger Apotheke;;;;;"Mo-Th 08:00-19:00; Fr 08:00-18:30; Sa 09:00-13:00";yes;13055
+node;60848447;52.53183530000001;13.469653599999997;Castello-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;
+node;60852928;52.527555199999995;13.4685134;Rosen Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-12:00";yes;10369
+node;68437791;52.4893922;13.4505245;Margareten-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";no;12435
+node;69226035;52.510556099999995;13.3958628;Leipziger Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00";yes;10117
+node;76507297;52.48154849999999;13.319069400000002;Preußen-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";limited;10713
+node;76519952;52.4865543;13.331406399999999;Bundes-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";yes;10715
+node;76596388;52.5431994;13.4423197;Mühlenberg-Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-14:00";yes;10409
+node;78244254;52.507124700000006;13.3947881;Axels Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-13:00";yes;
+node;79603436;52.5633045;13.328774300000001;Diamant Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 10:00-19:00";yes;13405
+node;79606682;52.5668918;13.3170343;Apotheke am Markt Reinickendorf;;;;;Mo-Fr 08:30-18:00, Sa 08:30-13:00;limited;13405
+node;79624638;52.570129099999996;13.3213944;Barlach Apotheke;;;;;Mo-Fr 08:30-18:30, Sa 08:30-13:00;yes;13403
+node;79688159;52.4815398;13.3289844;Park-Apotheke;;;;;Mo-Fr 08:30-18:30;yes;10715
+node;81362602;52.51049230000001;13.2716035;Kranich-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;14050
+node;87036261;52.5306975;13.3841248;Nordland Apotheke;;;Tina Töllner e.K.;;Mo-Fr 08:00-19:00;yes;10115
+node;87040402;52.511769199999996;13.386884300000002;Friedrichstadt Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-13:00";yes;10117
+node;89274697;52.521846999999994;13.4098188;Panorama Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-14:00";no;10178
+node;89274888;52.5197805;13.4108917;Bezirksapotheke am Roten Rathaus;;;BEZIRKSapotheke;;"Mo-Fr 09:00-19:00; Sa 10:00-19:00";yes;10178
+node;89275182;52.513380899999994;13.4053524;Fischerinsel-Apotheke;;;Ralf Goepfert e.K.;;"Mo-Fr 08:00-19:00; Sa 08:30-14:00";yes;10178
+node;203469194;52.5276071;13.5421939;Poseidon-Apotheke;;;;;;yes;12681
+node;203474469;52.5204665;13.5558118;Skarabäus-Apotheke;;;Raphael Abongnelah;;"Mo-Fr 08:30-19:00;Sa 08:30-13:00;Su,PH off";yes;12683
+node;250195921;52.526462499999994;13.3501221;Alte Roland-Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-13:00";yes;10559
+node;251737915;52.54972999999999;13.3498263;Virchow Apotheke;;;;;"Mo,Tu 08:30-19:00; We 08:30-18:30; Th 08:30-19:00; Fr 08:30-18:30";yes;13353
+node;254307048;52.5069033;13.3218338;Wotan Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";yes;10623
+node;255825174;52.481889200000005;13.440147;Wildenbruch Apotheke;;;Mosa Masalmeh;;"Mo-Fr 09:00-19:00; Sa 10:30-17:00";yes;12045
+node;255825368;52.4803687;13.4394937;Frühlicht-Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-14:00";yes;12043
+node;259081139;52.549263;13.4133047;Nordring Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-15:00; PH off";yes;10437
+node;259081143;52.5509103;13.407907700000003;Vita Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00";limited;10439
+node;260865620;52.41240869999999;13.5725538;Taut-Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-16:00";yes;
+node;261963290;52.49070540000001;13.4567328;Grüne Apotheke;;;DocMorris Kooperationen GmbH;;"Mo-Fr 09:00-18:00; Sa 10:00-14:00";yes;12435
+node;262213475;52.5241575;13.4800051;Möllendorff-Apotheke;;;;;Mo-Fr 08:30-18:30, Sa 08:30-13:00;yes;10367
+node;263699380;52.517681;13.5829;Robinson Apotheke;;;;;"Mo-Fr 08:00-18:30, Sa 08:00-13:00; PH off";yes;12619
+node;266630604;52.51114990000001;13.6121832;Georginen-Apotheke;;;Andrea Weigel;;"Mo-Fr 08:00-19:00; Sa 09:00-13:00; PH off";yes;12623
+node;266632232;52.509361;13.6138214;Mahlsdorfer Apotheke;;;;;"Mo,Tu 08:00-19:30, We-Fr 08:00-18:30, Sa 08:00-13:00; PH off";yes;12623
+node;266674656;52.50713679999999;13.592044;Neue Medikus Apotheke;;;Christoph Neumann e.K.;;"Mo-Fr 08:00-19:00;Sa 08:00-13:00; PH off";yes;12621
+node;267366952;52.5360082;13.4270624;Wins-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00; Su off";yes;10405
+node;267860831;52.5372848;13.187916300000001;Seegefelder-Apotheke;;;;;;no;13583
+node;268636979;52.49853910000001;13.3071113;Brandenburg-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;10707
+node;268726812;52.478949699999994;13.445178100000001;Rosegger-Apotheke;;;Axel Emmrich;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;12059
+node;268844381;52.612810299999985;13.231501400000003;Storchen-Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-13:00";yes;13503
+node;268844523;52.607564999999994;13.2348292;Apotheke am Markt;;;Ulrike Klaus;;"Mo-Fr 08:00-18:30;Sa 08:30-13:30";no;13503
+node;268981834;52.4935361;13.4134932;Grimm-Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 10:00-14:00";limited;10967
+node;269478054;52.507578999999986;13.414104;Apotheke am Engelbecken;;;Ralf Goepfert e.K.;;"Mo-Fr 08:00-19:00; Sa 08:30-14:00";yes;10179
+node;270814721;52.4271388;13.216597;Die Dorotheen Apotheke;;;Dr. Petra Schneider;;"Mo-Fr 08:30-20:00; Sa 08:00-14:00";yes;14129
+node;270906159;52.432762800000006;13.7098785;Rosen-Apotheke Berlin;;;;;;yes;12589
+node;271282692;52.54398899999999;13.373597600000002;Kolberger Apotheke;;;Michaela Meister;;"Mo-Fr 08:30-18:00; Sa 08:30-13:00";no;13347
+node;271405514;52.5320913;13.198171400000001;Hauptstadt Apotheke;;;Jana Schreiber;;"Mo-Th 08:00-19:00; Fr 08:00-18:00; Sa 09:00-13:00; Su,PH off";yes;13581
+node;271708716;52.5366282;13.2052104;Altstadt-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00; Su,PH off";yes;
+node;271708914;52.537686599999994;13.2060246;Löwen-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";no;
+node;271710934;52.537663499999994;13.2036654;Adler-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-16:00; Su,PH off";yes;13597
+node;271713876;52.54290799999999;13.205959400000001;Spandauer Apotheke;;;DocMorris;;"Mo-Fr 08:00-18:30; Sa 09:00-13:00; Su,PH off";limited;13585
+node;272385616;52.5211632;13.1970215;Jäger Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00; PH,Su off";yes;13595
+node;272385919;52.520894199999994;13.1948184;Adam Apotheke;;;;;"Mo-Fr 08:30-18:00; Sa 08:30-13:00";yes;13595
+node;272386317;52.525470500000004;13.1971411;Pichelsdorf Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30; Su,PH off";yes;13595
+node;272499930;52.4678648;13.4421953;Ringbahn-Apotheke;;;;;Mo-Fr 08:30-18:30, Sa 08:30-13:00;limited;12055
+node;272662737;52.4889422;13.3939616;Kaiser Apotheke;;;;;"Mo-Fr 08:30-20:00; Sa 09:00-20:00";yes;10961
+node;273743446;52.5356492;13.1956671;Apotheke Bahnhof Spandau;;;;;"Mo,Tu,Th 08:00-18:30; We,Fr 08:00-18:00; Sa 09:00-13:00";limited;13597
+node;274864546;52.5217984;13.198061;Hansa Apotheke;;;;;;no;
+node;275623282;52.51338019999999;13.6120014;gesundleben Apotheke Mahlsdorf;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-13:00; PH off";yes;12623
+node;275887592;52.52362949999999;13.386715;Galenus-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa,Su,PH off";no;
+node;276145617;52.4671189;13.4886389;Stern Apotheke;;;Christoph Albertini e.K.;;"Mo-Fr 08:00-19:00; Sa 08:30-13:30";limited;12437
+node;276774391;52.512828;13.1833779;Marien-Apotheke;;;;;"Mo-Fr 08:30-18:00; Sa 08:30-13:00";yes;13595
+node;280296894;52.436409299999994;13.346407900000003;Thalia Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;
+node;282744493;52.517377;13.4686866;Mirbach;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-13:30";yes;
+node;282762536;52.5144752;13.4648596;Frankfurter Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-15:00";yes;10247
+node;282836294;52.482545099999996;13.526263000000002;Treskow-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-13:00";yes;10318
+node;283346896;52.54675389999999;13.2094458;Uferpalais-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";no;
+node;287852225;52.5678242;13.5724583;Bärliner Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:30-16:30";yes;12689
+node;287970707;52.5643537;13.4445534;Apotheke im Kaufland;;;;;Mo-Sa 08:30-19:30;yes;13089
+node;291014069;52.4163173;13.3997542;Tulpen-Apotheke;;;Apothekerin Irmtraud Knuth;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00";yes;12107
+node;291212713;52.5473903;13.1871238;Atlas-Apotheke;;;Apotheker Dr. Christian Fechner e. K.;;"Mo-Fr 09:00-18:30; We 09:00-17:45; Sa 09:00-13:00";yes;13583
+node;291432407;52.4564263;13.3209201;Kreisel-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-18:00";yes;12165
+node;292699498;52.59535679999999;13.3351509;Birken-Apotheke;;;;;"Mo-Fr 08:00-19:30; Sa 08:00-16:00";yes;
+node;297410017;52.49970429999999;13.4969744;Pharmland-Apotheke;;;Dr. Frank Kiesewalter;;Mo-Sa 09:00-19:00;yes;10319
+node;297489806;52.41256760000001;13.359647;Helgoland Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;
+node;297512115;52.46758489999999;13.3308517;Helianthus-Apotheke;;;Sharareh Hemmati Sadeghi;;"Mo-Fr 08:30-19:00; Sa,Su off";no;12161
+node;297512117;52.4672318;13.327995500000002;Burger Apotheke;;;Norbert Peter e.K.;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";limited;12161
+node;304367397;52.52494009999999;13.142440100000002;Glückskind Apotheke;;;;;"Mo-Fr 09:00-14:00,15:00-18:00; Sa 09:00-13:00";yes;13591
+node;307983960;52.546418599999996;13.358656;Leo Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;13353
+node;308019535;52.5054076;13.5142084;Apotheke 24;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-14:00";yes;
+node;308719063;52.4274299;13.3262036;Hedwig-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:00-13:30";yes;12209
+node;310377174;52.48018969999999;13.342814100000002;Ahorn Apotheke;;;Bettina Achilles;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";no;10825
+node;310764887;52.50579219999999;13.512809600000002;Berliner Bär-Apotheke;;;Britta Küttner;;Mo-Fr 08:00-18:30;yes;
+node;311089081;52.5028212;13.3167347;M.C. Apotheke;;;;;;limited;10629
+node;312714262;52.423641599999996;13.3978849;Tauern-Apotheke;;;;;Mo-Fr 08:30-18:30;yes;12107
+node;312956048;52.4752159;13.2899562;Alexandrinen-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";no;14199
+node;313173921;52.56678019999999;13.4155075;Pankow-Apotheke;;;Christoph Gümpel;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";limited;13189
+node;313584459;52.4578484;13.2924415;Apotheke Dahlem-Dorf;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";limited;14195
+node;313933591;52.53558360000001;13.4063535;Arkona Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-18:00; Su 09:00-18:00";;10119
+node;314022672;52.50150829999999;13.3110277;Insel Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:30-13:00";no;10629
+node;315234035;52.4479601;13.3849712;Preußenapotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;12105
+node;315803527;52.491277399999994;13.3447676;Regina Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-14:00";no;10779
+node;315820338;52.48660039999999;13.3565305;Akazien-Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-18:00";yes;10827
+node;316533474;52.49790699999999;13.2973176;Waage Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 10:00-16:00";yes;10709
+node;316704530;52.52600649999999;13.3022696;Aida Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";no;10589
+node;317148496;52.521467599999994;13.4496352;Petersburger Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;10249
+node;317175755;52.4565269;13.319862;Albrecht-Apotheke Steglitz;;;Fr. Martina Bethke e.K.;;"Mo-Th 08:00-19:00; Fr 08:00-18:30; Sa off";yes;12165
+node;317552407;52.43328160000001;13.5362695;Easy Apotheke;;easyApotheke;Christian Melzer e.K.;;"Mo-Th 08:00-19:30; Fr 08:00-20:00; Sa 09:00-16:00";yes;12489
+node;317552408;52.4317485;13.537380700000002;Aesculap Apotheke;;;Christian Melzer e.K.;;"Mo,Tu,Th 08:00-18:30; We,Fr 08:00-18:00";yes;12489
+node;317614303;52.5174584;13.442880300000002;Fräulein Beckers Lieblingsapotheke;;;;;Mo-Fr 09:00-18:30;yes;10243
+node;319092509;52.526786599999994;13.4149448;Merlin-Apotheke;;;;;"Mo-We,Fr 08:00-18:30; Th 08:00-19:30; Sa 09:00-13:00";limited;
+node;319494473;52.5361217;13.2754707;Apotheke im Kaufzentrum;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";;13629
+node;322151533;52.527485599999984;13.3978184;Apotheke am Koppenplatz;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;
+node;323597684;52.4285785;13.3284113;Gertruden-Apotheke;;;Norbert Bartetzko;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";yes;12209
+node;324023598;52.5207833;13.5917073;Cecilien-Apotheke;;;Ludger Klabes;;"Mo-Fr 08:00-19:00, Sa 08:00-13:00; PH off";yes;12619
+node;324363717;52.51778289999999;13.4292246;Apotheke am Strausberger Platz;;;Christine Gunkel e.K.;;"Mo-Fr 09:00-18:30; Sa 09:00-14:00";yes;10243
+node;324789478;52.41308619999999;13.363884400000002;Anker Apotheke;;;;;"Sa 08:30-13:00; We 08:30-13:00; Mo,Tu,Th,Fr 08:00-18:30";yes;12277
+node;330966646;52.503192399999996;13.388315500000001;Hölderlin-Apotheke;;;;;"Mo,Tu,Th 08:30-19:00; We,Fr 08:30-18:30";yes;10963
+node;332555438;52.5088216;13.4612497;Seume-Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-14:00";limited;10245
+node;332555440;52.50623639999999;13.4658756;Apotheke am Ostkreuz;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-13:00";yes;10245
+node;332961993;52.55165399999999;13.3669194;Apotheke am Nauener Platz;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-14:00";yes;
+node;332964520;52.54986749999999;13.3686632;Dr. Gropler´s Apotheke;;;;;Mo-Tu 08:00-18:30, We 08:00-18:00, Th 08:00-18:30, Fr 08:00-18:00, Sa 09:00-13:00;yes;13347
+node;333408605;52.47765369999999;13.4258598;Werbellin-Apotheke;;;;;"Mo-Fr 08:30-20:00; Sa 09:00-18:00; Su off";yes;12049
+node;333410692;52.4773102;13.4229686;Apotheke am Herrfurthplatz;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-14:00";limited;12049
+node;333909847;52.55289109999999;13.4058278;Driesener Apotheke;;;;;"Mo,Tu,Th 08:00-19:30; We,Fr 08:00-18:30; Sa 08:00-13:00";no;10439
+node;336117214;52.507096;13.3063256;Grüne Apotheke 62;;;;;"Mo-Fr 09:00-19:00; Sa 10:00-16:00; Su,PH off";yes;10627
+node;340129941;52.50688860000001;13.323447400000001;Apotheke Carmer-7;;;Bettina Moeglich;;"Mo-Tu,Th-Fr 08:00-20:00; We 08:00-19:00; Sa 09:00-14:00";no;10623
+node;343784476;52.543384599999996;13.5712888;Fasanen-Apotheke;;;;;Mo-Fr 09:00-18:00;yes;12685
+node;347298415;52.43168770000001;13.3373088;Seydlitz Apotheke;;;;;"Mo-Fr 08:30-18:00; Sa 08:30-13:00";yes;12247
+node;347422942;52.4415204;13.298633800000001;Eichen Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;12205
+node;348052909;52.4380311;13.233166;Augusta-Apotheke am Mexikoplatz;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;14163
+node;349301668;52.506088899999995;13.3140939;Leibniz Apotheke Berlin;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;10625
+node;352983796;52.45448739999999;13.3238828;Kronen-Apotheke;;;;;"Mo-Fr 08:00-18:00; Sa 08:00-13:00; Su,PH off";;12165
+node;353744167;52.4845367;13.3847889;Apotheke am Flughafen;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";limited;12101
+node;356807869;52.5495274;13.4153133;Arcaden Apotheke;;;;;"Mo-Fr 08:30-20:00; Sa 09:00-20:00";yes;10439
+node;366186442;52.5270388;13.3302792;Hutten-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;10555
+node;366536622;52.524205099999996;13.3343198;Jagow-Apotheke;;;;;"Mo-Th 08:30-19:30; Fr 08:30-18:30; Sa 08:30-14:00";yes;10555
+node;371157962;52.54768299999999;13.414619600000002;Gethsemane-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;10437
+node;380498298;52.51856029999999;13.3879579;Dorotheenstadt Apotheke;;;Ulrike Uhlig;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;10117
+node;380498345;52.5247199;13.3794578;MediosApotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;10117
+node;387491865;52.459031200000005;13.5255932;Wilhelminenhof Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-12:30";limited;12459
+node;393409421;52.4977192;13.2927797;easyApotheke;;easyApotheke;;;"Mo-Fr 09:00-19:00; Sa 09:00-16:00";yes;10711
+node;393409422;52.497620899999994;13.2956562;Sky Apotheke am Kudamm;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";yes;10711
+node;399348493;52.5047368;13.4953236;Elsen-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";yes;10317
+node;400912055;52.6066817;13.419909200000001;Apotheke am Hugenottenplatz;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00";yes;13127
+node;409760015;52.495709899999994;13.2976849;Apotheke am Hochmeisterplatz;;;;;"Mo,Tu,Th,Fr 09:00-18:30; We 09:00-14:00; Sa 09:00-13:30";yes;10709
+node;409775548;52.561849200000005;13.206948400000002;Engel Apotheke;;;Nico Hauffe e.K.;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00; Su,PH off";yes;13587
+node;409925337;52.505339799999994;13.5582606;Polimedica-Apotheke;;;Heike Gebauer e.K.;;"Sa 08:00-13:00; Mo-Fr 08:00-19:00";yes;12683
+node;409925350;52.459278600000005;13.5795409;Phönix-Apotheke;;;Dr. Ulrike Timm e.K.;;"Mo-Th 08:00-19:00; Fr 08:00-19:00; PH off; Sa 08:00-14:00";yes;12555
+node;410135921;52.4941966;13.4356179;Reichenberger Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-13:30";yes;10999
+node;410499179;52.55164210000001;13.5782485;Blumberger Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:30-13:00; Su off";yes;12679
+node;411273144;52.5576682;13.2082963;Askanier Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00; PH off";yes;13587
+node;412408145;52.4860593;13.356676600000002;Kaiser Wilhelm Apotheke;;;;;"Mo-Fr 09:00-20:00; Sa 09:00-18:00";yes;10827
+node;415318053;52.5420046;13.420071100000001;Apotheke am Helmholtzplatz;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-15:00";yes;10437
+node;416660118;52.5114912;13.3083188;Apotheke an der Oper;;;Karsten Kiepert;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00; Su,PH off";yes;10627
+node;416660134;52.5111671;13.305522100000001;Minerva-Apotheke;;;Farhad Rasta;;"Mo-Fr 09:00-19:00; Sa 09:00-18:00; Su,PH off";yes;10627
+node;416660138;52.5096216;13.3054736;Bong-Apotheke;;;Thomas Bong e. K.;;"Mo-Fr 08:30-20:00; Sa 09:00-20:00; Su,PH off";yes;10627
+node;416660142;52.50902539999999;13.3067193;Goethe Apotheke;;;Sigrun Klemp;;"Mo-Fr 08:30-18:30; Sa 08:30-14:00";yes;10625
+node;419545768;52.55143999999999;13.3827993;Herz Apotheke;;;Ihsan Vurankaya;;"Mo-Sa 08:30-22:30; Su 10:00-22:30";yes;13357
+node;427670055;52.5120353;13.4967682;Aponeo;;;Konstantin Primbas e.K.;;Mo-Fr 09:00-18:00;yes;10365
+node;428114271;52.441421399999996;13.3156473;Central-Apotheke;;;Judit Gottwald;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";limited;12203
+node;428114289;52.4476658;13.3150432;Laurentius-Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-14:00; Su off";limited;12203
+node;428293745;52.5255288;13.3050256;Apotheke am Mierendorffplatz;;;;;Mo-Fr 08:30-18:30, Sa 08:00-13:00;no;10589
+node;438089365;52.548635999999995;13.504055300000001;Apotheke im Storchenhof;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;
+node;438098504;52.470690299999994;13.441201;Euro-Apotheke;;;;;"Mo-Fr 08:30-19:00;Sa 09:00-18:00";yes;12055
+node;439234903;52.4512997;13.624489;Kristinen-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;
+node;439234905;52.45032969999998;13.6249106;Anker-Apotheke;;;;;Mo-Fr 08:00-19:00;yes;
+node;440322354;52.499708000000005;13.3912545;Mehringplatz Apotheke Berlin;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;10969
+node;440330654;52.48034599999999;13.436324200000001;Dafne Apotheke;;;;;"Mo-Fr 08:30-19:30; Sa 09:30-18:00";yes;
+node;440332220;52.480667700000005;13.435211;Neukölln-Apotheke;;;;;"Mo-Fr 08:30-19:30; Sa 09:30-19:30";limited;12043
+node;440333191;52.48141720000001;13.434108400000001;Forum Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-18:00";yes;12043
+node;440335563;52.48508240000001;13.4266376;Libertas Apotheke;;;;;"Mo-Th 08:30-19:00; Fr 08:30-18:30; Sa 09:30-14:00";yes;12043
+node;440338666;52.477312899999994;13.438493500000002;Wilhelm Busch Apotheke;;;Petra Lorenz;;Mo-Fr 08:30-19:00, Sa 08:30-18:00;limited;12043
+node;440340785;52.4734058;13.4405484;Bären Apotheke;;;;;"Mo,Tu,Th 08:30-19:00; We 09:00-19:00; Fr 08:30-18:30; Sa 09:00-15:00";no;12043
+node;441512663;52.475959499999995;13.4265886;Ulrich-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";yes;12049
+node;441514950;52.4794042;13.4257606;Arminius Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";limited;
+node;441878984;52.4699293;13.4631867;Sonnenblumen Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;
+node;441878991;52.474095299999995;13.4496732;Hindenburg-Apotheke;;;Laia Saatkari;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";limited;12055
+node;442351144;52.46694469999999;13.385963700000001;Pelikan Apotheke;;;;;"Mo-Th 08:30-19:30; We,Fr 08:30-18:30; Sa 08:00-14:00";yes;12099
+node;442390303;52.45682039999999;13.3844542;Hafen-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";yes;12099
+node;442393071;52.4466168;13.3852622;Fortunatus Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;12109
+node;442394335;52.44612519999999;13.385909;Akazien Apotheke;;;;;Mo-Fr 08:30-18:30;limited;12109
+node;442394341;52.4451968;13.3856432;Markt Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";no;12109
+node;442705525;52.466503299999985;13.4316536;Hermann Apotheke;;;;;Mo,Tu,Th 09:00-18:30, Sa 09:00-13:00, We,Fr 09:00-18:00;yes;12051
+node;443464250;52.4639518;13.4336361;Glasow-Apotheke;;;Ralf Katzur;;"Mo,Tu,Th 09:00-18:30; We,Fr 09:00-18:00; Sa 09:00-12:00";yes;12051
+node;443604961;52.491903099999995;13.394299100000001;Apotheke zum Goldenen Einhorn;;;;;"Mo,Tu,Th 08:30-19:00; We,Fr 08:30-18:30; Sa 09:30-13:00";no;10961
+node;445821371;52.45644050000001;13.4372988;Orchideen-Apotheke;;;;;"Mo,Tu,Th 08:30-18:30; We,Fr 08:30-18:00; Sa 08:30-13:00";yes;
+node;445821378;52.453325899999996;13.438621;Luisen-Apotheke;;;;;"Mo-Th 09:00-18:30; We,Fr 09:00-18:00; Sa 09:30-12:30";yes;12347
+node;446759637;52.5001376;13.3065427;Brillant Apotheke;;;;;"Mo-Fr 08:30-20:00; Sa 09:00-19:00";yes;10709
+node;448811294;52.4901283;13.4235773;Avicenna Apotheke;;;;;;;10967
+node;448913486;52.546825;13.4126429;Cecilien-Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 10:00-14:00; PH off";yes;10437
+node;448915579;52.53292179999999;13.4122894;Arminius-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";yes;
+node;452946886;52.53592370000001;13.4743188;Koala-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";yes;13055
+node;452951395;52.4421453;13.2408724;Krumme Lanke Apotheke;;;Michaela Kretzschmar;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;14163
+node;453013649;52.52801060000001;13.4679731;Apotheke am Fennpfuhl;;;;;"Mo-Th 08:00-18:30; Fr 08:00-18:00; Sa 08:30-12:30";yes;10369
+node;454167250;52.55870300000001;13.413785;Bartels Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";yes;
+node;454216844;52.569669000000005;13.4033014;Koala Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-20:00";yes;13187
+node;454234943;52.5152094;13.4853643;Rusche-Apotheke;;;Ursula Stübner;;"Mo-Th 08:00-18:30; Fr 08:00-18:00";yes;10365
+node;456388989;52.452556;13.5094857;Sterndamm-Apotheke;;;Alexander Rogowski e.K.;;"Mo-Th 08:00-19:00; We,Fr 08:00-18:30; Sa 09:00-12:30";yes;12487
+node;456389100;52.445833099999994;13.506077200000002;Apotheke Johannisthal;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-13:00";yes;
+node;456414245;52.441258099999985;13.458841100000003;Pfauen-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:30-13:30";yes;
+node;456421034;52.4426146;13.4568396;Fontane-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa off";yes;12351
+node;458915641;52.57079660000001;13.4103966;Adler Apotheke;;;;;Mo-Fr 08:30-19:00;limited;13187
+node;459166572;52.54496960000001;13.368633300000003;Zieten Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";yes;13347
+node;459650830;52.49122800000001;13.423493700000002;Easy Apotheke;;easyApotheke;;;"Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su off";yes;10967
+node;459653935;52.49666359999999;13.4199367;Paul-Lincke-Apotheke;;;Johannes Harter;;"Mo-Fr 08:00-20:00; Sa 08:30-16:00";yes;
+node;459673262;52.5816372;13.4045453;Lavendel Apotheke;;;;;"Mo-Th 09:00-18:30; Fr 09:00-18:00; Sa,Su off";yes;13156
+node;459785177;52.5595433;13.335479500000002;Steinbock-Apotheke;;;;;Mo-Fr 09:00-18:30, Sa 09:00-13:00;no;
+node;459799715;52.54517099999999;13.360830900000002;Müller-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-16:00";yes;
+node;460523245;52.5241148;13.1973279;Hohenzollern-Apotheke;;;H.W. Kopsch;;;yes;13595
+node;461626277;52.516402199999995;13.4406999;Europa Apotheke;;;Katrin Peter e. K.;;Mo-Fr 08:30-18:30, Sa 08:30-13:00;yes;10243
+node;471136927;52.45591460000001;13.3796436;NEO Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 10:00-16:00";;12103
+node;472371488;52.53651489999999;13.603422;VivApotheke in Hellersdorf;;;;;Mo-Fr 08:30-18:30;yes;12627
+node;475236781;52.468337999999996;13.4305501;Tasmania Apotheke;;;;;Mo-Fr 08:30-19:30;yes;12051
+node;476243460;52.4857173;13.4660642;Luna Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;12435
+node;482797544;52.4010732;13.5617695;Sabelus XXL Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";limited;12526
+node;499046359;52.5920493;13.3830878;Kastanien-Apotheke Pankow;;;;;Mo-Sa 08:00-20:00;yes;13158
+node;499963012;52.41574990000001;13.1456517;Stolpe-Apotheke;;;Bianca Dabbagh e.K.;;"Mo-Fr 08:30-18:30; We 08:30-18:00; Sa 08:30-13:00";no;14109
+node;502409526;52.46423159999999;13.4857268;Baumschulen-Apotheke;;;;;"We-Fr 08:00-19:00; Sa 08:00-15:00";yes;12437
+node;505990860;52.494355899999995;13.3835242;Rathaus Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-14:00; Su,PH off";yes;10963
+node;508423804;52.47737659999999;13.2811924;hagen apotheke;;;;;"Mo-Fr 08:30-18:30;Sa 08:30-13:30";no;14199
+node;510624102;52.46098739999999;13.38514;Albrecht-Apotheke;;;Heike Borchardt;;"Mo,Tu,Th 08:30-19:00; We,Fr 08:30-18:30; Sa 08:30-14:00; Su,PH off";yes;12099
+node;516609077;52.5898484;13.2842663;Gorki-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-15:00";yes;13507
+node;518011179;52.58763549999999;13.2860212;Adler-Apotheke;;;;;Mo-Fr 08:30-19:00, Sa 09:30-13:30;yes;13507
+node;520518100;52.51209809999999;13.3105177;Opernviertel-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";yes;10625
+node;527503229;52.4728776;13.3071455;Sankt Rochus Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;14197
+node;527503232;52.4745972;13.3146337;Rheinland Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;14197
+node;527873296;52.4195999;13.5403651;Normannen-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:30-13:00;PH off";no;12524
+node;528643412;52.4247473;13.5276421;Elefanten Apotheke;;;;;Mo-Fr 08:30-18:30, Sa 09:00-14:00;yes;
+node;529805424;52.45658629999999;13.5089986;Europa-Apotheke;;;;;Mo-Sa 09:00-19:00;yes;12439
+node;530687969;52.4473124;13.5758981;Sano Apotheke;;;Omar Obaid;;"Mo-Fr 08:00-19:00; Sa 10:00-19:00; PH off";no;
+node;534879643;52.48666889999999;13.2975626;Hohenzollerndamm Apotheke;;;Dr. Martin Krause;;"Mo-Th 08:30-18:30; We,Fr 08:30-18:00; Sa 08:30-13:00";yes;14199
+node;538057637;52.4581201;13.578626600000002;Apotheke im Forum Köpenick;;;Nicola Runge e.K.;;"Mo-Fr 08:00-20:00; Sa 09:00-20:00; PH off";yes;12555
+node;564123162;52.5181103;13.496335000000002;Nibelungen-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";yes;10365
+node;571800623;52.4215579;13.3702571;St. Hubertus;;;;;"Mo,Tu,Th,Fr 08:30-18:30; We 08:30-18:00; Sa 08:30-13:00";yes;12277
+node;573452398;52.499528;13.507379800000002;Apotheke in der Volkradstraße;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";yes;
+node;576608994;52.549968699999994;13.3891501;Apotheke im Gesundbrunnen-Center;;;;;Mo-Sa 09:00-20:00;yes;13357
+node;581322478;52.5503414;13.3855631;Brunnen Apotheke;;;;;"Mo,Tu,Th 08:30-19:00; We 08:30-15:00; Fr 08:30-18:30";yes;13357
+node;582854286;52.41934080000001;13.3684082;Ursus-Apotheke;;;;;"Mo-Fr 08:30-18:00; Sa 08:30-13:00";yes;12277
+node;585143218;52.38694399999999;13.3954661;Schwarze Adler Apotheke;;;;;;no;12307
+node;585144206;52.386890099999995;13.3997371;Bahnhof-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00; PH off";no;12305
+node;585473264;52.542087599999995;13.3701655;Lessing Apotheke;;;Apotheker Baha Amouri e.K.;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00; Su off";yes;13347
+node;588141093;52.38653990000001;13.404185;Linden Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:30-13:30";limited;12305
+node;588552725;52.549441299999984;13.4553976;Katharinen Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-13:00";no;
+node;588552733;52.5492679;13.456262600000002;Medicus Apotheke;;;;;"Mo-Fr 08:00-19:30; Sa 08:30-14:00";yes;13088
+node;588557536;52.5487495;13.4506766;Sky Apotheke am Antonplatz;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-14:00";yes;13086
+node;593781884;52.435281299999986;13.343722200000002;Lankwitz-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";no;12247
+node;595536654;52.524593800000005;13.4032424;MediosApotheke Hackescher Markt;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-19:00";no;10178
+node;602531459;52.5492948;13.353572;Pluspunkt Apotheke Wedding;;;;;"Mo-Fr 08:15-20:00; Sa 08:30-16:00";yes;13353
+node;604938266;52.4874834;13.423894200000001;Apotheke im Karstadt Hermannplatz;;;Susanne Marquardt;;Mo-Sa 09:00-20:00;yes;10967
+node;608524481;52.55024099999999;13.4142615;Prenz’l-Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 08:30-20:00; PH off";yes;10439
+node;609142032;52.429256499999994;13.4536256;Elch Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-20:00";yes;
+node;609146610;52.429579999999994;13.4570794;Gropius-Apotheke;;;;;;yes;12353
+node;610199208;52.3865161;13.4066989;Tempelritter-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:30-13:00";yes;12305
+node;616284712;52.5161624;13.4787925;Apotheke am Rathaus;;;Sliman Dirki;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00; PH off";limited;10367
+node;621584928;52.43737149999998;13.447768900000002;Gerhart-Hauptmann-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-13:00";yes;12359
+node;627415668;52.55057;13.3842488;Gesundbrunnen- Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";yes;13357
+node;630214264;52.51361659999999;13.5179566;Apotheke an der Rhinstraße;;;;;Mo-Sa 08:30-19:30;yes;
+node;630214267;52.5137587;13.5198414;Bahnhof-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00";yes;
+node;631755396;52.6331147;13.2887685;Elch-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;13465
+node;635821864;52.412392999999994;13.3208889;Pantherapotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";yes;12209
+node;636005023;52.47670489999999;13.288994;Rathaus-Apotheke Schmargendorf;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-14:00";yes;14199
+node;638953355;52.5060983;13.4957547;Weitling-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-16:00";no;10317
+node;644658975;52.5539606;13.3923404;Jülicher Apotheke;;;;;"Mo,Tu,Th,Fr 09:00-18:00; We 09:00-14:00; Sa 08:30-13:00";yes;13357
+node;645677466;52.526532799999984;13.335731300000003;die Neue Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-18:00";yes;10551
+node;645677469;52.5268142;13.3365504;Arminius Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-14:00";yes;10551
+node;646579859;52.5034922;13.3429298;Ansbacher Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-16:00";yes;10787
+node;647943536;52.518355699999994;13.322868100000003;Hubertus Apotheke am Salzufer;;;;;"Mo-Fr 08:30-18:00; Sa,Su off";yes;10587
+node;650633578;52.52356900000001;13.3363347;Ludwigs-Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-14:00";yes;10555
+node;653256888;52.4488384;13.3038018;Apotheke am Asternplatz;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-13:30";yes;12203
+node;653289588;52.541044799999995;13.4403303;easyApotheke;;easyApotheke;;;"Mo-Fr 08:30-19:00; Sa 09:00-16:00";yes;10409
+node;656006001;52.4234139;13.2419523;Düppel Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;14165
+node;656210648;52.532545699999986;13.1556432;Mariannen-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00; Su,PH off";yes;13591
+node;658444284;52.54184899999999;13.3503744;Apotheke am Augustenburger Platz;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-14:00";yes;13353
+node;658612646;52.4607968;13.324152200000002;Schildhorn Apotheke;;;;;"Mo-Sa 09:00-20:00; Su,PH off";yes;12163
+node;661092195;52.51308809999999;13.3048087;Atlantis-Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-16:30";yes;10585
+node;661126965;52.5172034;13.3043479;Flora-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";yes;
+node;663008203;52.478053599999996;13.2821088;Karlsbader Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";no;14193
+node;665535053;52.5080757;13.3018276;Pestalozzi Apotheke;;;Sarab Ridha;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";no;10627
+node;666388871;52.48860030000001;13.3013735;Erasmus-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";no;10713
+node;666961028;52.5379148;13.279958500000001;Siemensstadt Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";yes;13627
+node;667211329;52.512316699999985;13.2653691;Fürstenplatz-Apotheke;;;;;"Mo,Tu,Th,Fr 08:00-19:30; Sa 09:00-14:00; We 08:00-14:00";yes;
+node;667211352;52.51063800000001;13.2698479;Quant Apotheke;;;;;"Mo,Tu,Th 08:00-19:00; We,Fr 08:00-18:00; Sa 09:00-13:00";yes;14052
+node;667211375;52.519193099999995;13.2572734;Raphael-Apotheke;;;Inh. Kristin Kneuß e.K.;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;14052
+node;667211386;52.515875300000005;13.2609904;Reichs-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00";limited;
+node;667211398;52.5160655;13.261601400000002;Apotheke am Steubenplatz;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-13:30";yes;14052
+node;668246090;52.449704499999996;13.2530168;Barbara-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";limited;14169
+node;668899440;52.504119;13.5124502;Apotheke am Tierpark;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-12:00";yes;10315
+node;670658040;52.497790299999984;13.3609228;Königin-Luise-Apotheke;;;;;"Mo-Fr 08:30-20:00; Sa 08:30-14:00";yes;10783
+node;671210857;52.58365;13.301616;Annen-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00; PH off";no;13509
+node;671390314;52.523574100000005;13.5438535;VitaCura-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-13:00";yes;12681
+node;671488820;52.5239265;13.4623091;Apotheke am S-Bahnhof Storkower Straße;;;Sylke Möller;;Mo-Sa 09:00-18:00;yes;10249
+node;671696780;52.5185444;13.2787702;Westend - Apotheke;;;;;"Mo-Fr 08:30-18:00; Sa 09:00-12:00";yes;14050
+node;674086086;52.54806359999999;13.2013519;Kronen-Apotheke;;;;;"Mo-Fr 08:00-18:00; Sa 09:00-13:00";yes;13585
+node;674316062;52.50448919999999;13.307555100000002;Gervinus-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-16:00";no;10629
+node;678295768;52.6208593;13.3136912;Waldsee-Apotheke;;;;;;yes;13467
+node;689563385;52.457614299999996;13.3217071;Christophorus-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-18:00";limited;12163
+node;691484619;52.45801359999999;13.329950700000001;Althoff-Apotheke;;;Apothekerin Daniela Stoepel e.K.;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;12169
+node;691484670;52.468118499999996;13.332020900000002;Dr. Krachts Apotheke;;;Abdolreza Morad-Reza;;"Mo-Fr 08:30-19:00; Sa 09:00-16:00";no;12161
+node;699533239;52.404124200000005;13.5072138;Gartenstadt Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";limited;12355
+node;699538009;52.42010629999999;13.4920406;Apotheke Alt-Rudow;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-14:00";yes;12357
+node;703042593;52.429269799999986;13.4779131;Paracelsus Apotheke;;;;;"Mo-Fr 08:30-18:00; Sa 08:00-14:00";no;12357
+node;703802174;52.4866223;13.3386726;Meraner Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-13:00";yes;10825
+node;715203766;52.4729719;13.2991581;Möwen-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-13:00";yes;14199
+node;715203882;52.488820399999994;13.322473200000001;Fortuna-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:30; Su off";yes;10717
+node;715203887;52.49015130000001;13.3227162;Josephinen Apotheke;;;;;;yes;
+node;715911607;52.5103771;13.2975749;Suarez-Apotheke;;;Nelli Smachtin;;"Mo-Fr 08:30-19:00; Sa 09:00-15:00";yes;14057
+node;718143915;52.506315900000004;13.2842068;Apotheke am Funkturm;;;;;"Mo,Tu,Th,Fr 08:30-18:30; We 08:30-18:00; Sa 08:30-13:00";no;14057
+node;730172940;52.4931996;13.3667198;Goeben-Apotheke;;;Mojgan Yousefi Kamangar e.K.;;"Mo-Fr 09:00-18:30; Sa 09:00-13:00";yes;10783
+node;733902771;52.42542749999999;13.4630198;Centrum Apotheke;;;;;;yes;12353
+node;737199963;52.5268169;13.4784367;Pegasus Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";limited;
+node;738996191;52.499449500000004;13.3637956;Kurmark Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-13:30";no;10785
+node;747517159;52.589305800000005;13.401463600000001;Nordend-Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-12:00";no;
+node;753467604;52.5714517;13.4108555;Mendel Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-13:00";yes;13187
+node;762002923;52.48704020000001;13.5749614;Heide-Apotheke;;;Birgit Schmidt e.Kfr.;;"Mo-Fr 08:30-18:30, Sa 09:00-12:30; PH off";no;12621
+node;765341424;52.565709299999995;13.397257;Eulen Apotheke;;;;;Mo-Fr 08:30-19:00, Sa 09:00-14:00;yes;13187
+node;765566778;52.43214489999999;13.2591411;Adler-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00; Su,PH off";yes;14169
+node;766742178;52.4904307;13.4094009;Sternlicht Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-14:00";yes;10967
+node;766875155;52.43822839999999;13.5480046;Elefanten-Apotheke;;;Anne Poppe e.K.;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;12489
+node;766875188;52.4360165;13.543222;Adler Apotheke;;;Oscar Wilfried Lienau e.K.;;Mo-Fr 08:00-19:00, Sa 09:00-14:00;yes;12489
+node;769270129;52.5743966;13.3595153;Kopenhagener Apotheke;;;;;Mo-Fr 08:30-18:30, Sa 08:30-13:00;limited;13407
+node;769318454;52.573665;13.3594452;Lindauer-Apotheke;;;Azam Azadegan e.K.;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00; PH,Su off";limited;13409
+node;769365479;52.502898699999996;13.4129908;Apotheke am Moritzplatz;;;;;"Mo,Tu,Th,Fr 08:30-19:00; We 09:00-13:00";yes;10969
+node;769847926;52.49086440000001;13.4158532;Urban-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;10967
+node;769847931;52.4919934;13.4137912;Körte-Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-13:00";yes;10967
+node;770651959;52.554400199999996;13.4317943;Sonnen Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00";limited;13086
+node;771332595;52.49791009999999;13.340083000000002;Bavaria-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-16:00";yes;10777
+node;775342929;52.4589046;13.322341700000003;Germania Apotheke;;;Apothekerin Sabine Brakowski e.K.;;"Mo-Fr 08:30-19:00; Sa 09:30-18:30; Su,PH off";yes;12163
+node;775578347;52.5359441;13.4218153;Prenzlauer Apotheke;;;;;"Mo-Fr 09:00-19:30; Sa 09:00-18:00";yes;10405
+node;795255878;52.45095379999999;13.3409295;Brigitten-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";yes;12169
+node;808390982;52.5678366;13.5256044;Brunnen-Apotheke;;;;;Mo-Fr 08:00-19:30, Sa 09:00-12:00;yes;13057
+node;808390994;52.564830099999995;13.5075743;Auxilia-Apotheke;;;;;"Sa 08:00-12:30; Fr 08:00-18:30; Mo-Th 08:00-19:00";yes;13051
+node;808391031;52.56739139999999;13.5180117;Pluspunkt Apotheke im Warnitzer Bogen;;;;;"Mo-Fr 08:30-18:00; Sa 08:30-13:00";yes;13057
+node;813811847;52.442900499999986;13.2960084;Curtius-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;12205
+node;816598789;52.51877469999999;13.3429225;Apotheke am Hansaplatz;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-13:00";yes;10557
+node;833390882;52.464665399999994;13.3261851;easyApotheke;;easyApotheke;Mehmet Geyik e.K.;;"Mo-Fr 09:00-20:00; Sa 10:00-20:00";yes;12163
+node;848509143;52.49927819999999;13.4196742;Apotheke Berg;;;;;"Mo,Tu,Th 08:30-19:00; We,Fr 08:30-19:00; Sa 10:00-18:00";yes;10999
+node;849520185;52.44143049999999;13.5873859;Wilhelm-Voigt-Apotheke;;;;;"Mo-Fr 08:00-20:00, Sa 08:00-16:00; PH off";yes;12559
+node;853806321;52.4119945;13.4022416;Grüne Apotheke Lichtenrade;;;Apothekerin Franziska Bukowski;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";no;12305
+node;854996274;52.5506076;13.3630015;Utrechter Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00";no;13347
+node;858380325;52.53538609999999;13.286366100000002;Apotheke Charlottenburg-Nord;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;
+node;858382391;52.5555383;13.5592685;Sanimedius-Apotheke im Plaza Marzahn;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-14:00";yes;12687
+node;876479038;52.51214009999999;13.4551452;Grünberger Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-13:00";yes;10245
+node;928338769;52.498115799999994;13.384792;Zieten Apotheke;;;(Ulrike Zimmermann);;"Mo-Fr 08:00-18:30; Sa 09:00-14:00";no;10963
+node;931658983;52.484367;13.4434517;Lucia-Apotheke am Wildenbruchplatz;;;;;Mo-Fr 09:00-18:30;yes;
+node;933513518;52.439091;13.2153341;Neue Apotheke am See;;;;;Mo-Sa 08:00-20:00;yes;14129
+node;956306643;52.5122639;13.3903812;Apotheke Q205;;;;;Mo-Fr 08:00-20:00, Sa 09:00-19:00;yes;10117
+node;977657079;52.617189100000004;13.490385800000002;Achilles Apotheke;;;;;;limited;13125
+node;983454566;52.5136594;13.4731765;Friedrich Apotheke;;;Katrin Springer;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00; PH off";no;10247
+node;992805862;52.4372593;13.3451962;Flora-Apotheke;;;;;"Mo,Tu,Th 08:30-18:30; We,Fr 08:30-18:00; Sa 08:30-13:00";no;12247
+node;998713196;52.4196142;13.1575816;Wannsee Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;14109
+node;1008402120;52.4180116;13.436734;Punkt Apotheke;;;;;"Mo-Fr 08:30-18:00; Sa 08:30-13:00";yes;
+node;1018833559;52.4976442;13.4306508;Mozart Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-14:00";no;10999
+node;1020532583;52.4743541;13.2944008;Schmargendorfer Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";no;14199
+node;1032978552;52.53579500000001;13.4961485;Stern-Apotheke;;;;;Mo-Sa 08:30-19:00;yes;13055
+node;1037241970;52.55116869999999;13.163271;Damian Apotheke;;;;;;yes;13589
+node;1038217551;52.5475503;13.1771981;Falken-Apotheke Spandau;;;;;"Mo,Tu,Th 08:00-19:00; We,Fr 08:00-18:30; Sa 08:00-14:00";yes;13583
+node;1042258380;52.4363152;13.2608479;Berolina Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;14169
+node;1051174903;52.4107881;13.2617669;Süd-Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su off";yes;14165
+node;1075295993;52.4344191;13.2604293;Stadt Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-16:00; Su,PH off";yes;14169
+node;1082750111;52.437533900000005;13.261569200000002;Staufen-Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00";no;14169
+node;1083676123;52.501084899999995;13.408340600000002;Prinzen Apotheke;;;;;"Mo,We,Fr 08:30-18:30; Tu,Th 08:30-19:00; Sa 09:00-14:00";yes;10969
+node;1094105653;52.52771370000001;13.5386173;Baba Jaga;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;
+node;1110626664;52.4903456;13.4277648;Apotheke zum goldenen Anker;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-14:00";limited;
+node;1124601226;52.633925600000005;13.2896726;Park-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-14:00";no;13465
+node;1124612201;52.6325774;13.2869838;Ludolfinger-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";yes;
+node;1143798306;52.5440277;13.4416805;pro-samed Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su off";yes;10409
+node;1145597661;52.57743690000001;13.2791669;Apotheke am Tegeler See;;;;;Mo-Fr 08:30-18:00, Sa 08:30-13:00;;13507
+node;1163265616;52.51362530000001;13.2956492;Borussia-Apotheke;;;Ursula Geibel;;Mo-Fr 09:00-18:00;limited;14059
+node;1169920988;52.438822099999996;13.380108;easyApotheke Mariendorf;;easyApotheke;;;Mo-Sa 09:00-18:00;yes;12107
+node;1200964445;52.510311699999995;13.2827609;WitzlebenApotheke24;;;Witzleben Apotheke;;"Mo,Tu,Th 08:00-19:00; We,Fr 08:00-18:30";yes;14057
+node;1200964491;52.5102306;13.281428299999998;WitzlebenApotheke26;;;Witzleben Apotheke;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;14057
+node;1212618057;52.478759499999995;13.5243036;Sonnenschein-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-13:00";yes;
+node;1234501223;52.55432449999999;13.3456342;Paul Gerhardt Apotheke;;;;;"Mo-Fr 08:30-19:30; Sa 09:00-14:00";limited;
+node;1235266856;52.4805013;13.6013424;Sonnen-Apotheke;;;Monika Wahren e.K.;;"Mo-Fr 08:30-18:30; Sa 09:00-12:00; PH off";yes;12623
+node;1236581643;52.5501219;13.3530389;Pluspunkt Apotheke Müllerstraße;;;;;"Mo-Fr 08:00-20:00; Sa 08:00-18:00";yes;13353
+node;1246989790;52.504348799999995;13.409274200000002;Apotheke zum Schwan;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";limited;10969
+node;1252777062;52.588565300000006;13.2843949;Schloss-Apotheke Tegel;;;Apotheker Hani Ayade;;"Mo-Fr 08:00-19:00; Sa 09:00-16:00";yes;13507
+node;1252944782;52.589547399999994;13.2826806;Alte Spree Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:30";yes;13507
+node;1257075697;52.5237553;13.439891700000002;Apotheke am Friedrichshain;;;;;"Sa 08:30-12:30; Mo-Fr 08:00-18:30";yes;
+node;1298246171;52.54054179999999;13.3938688;Vineta Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;13355
+node;1298511709;52.5380192;13.3854708;Apotheke am Gartenplatz;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00";yes;
+node;1315650095;52.49204319999999;13.3869021;Kur-Apotheke;;;;;Mo-Fr 08:30-19:30, Sa 09:30-14:30;yes;10961
+node;1336599080;52.45530259999999;13.5770429;Dr. Rothes Apotheke;;;Gunnar Arendt e.K.;;"Mo-Fr 08:00-19:00; Sa 08:30-13:00; PH off";limited;12555
+node;1336725194;52.444917999999994;13.5747201;Stadt-Apotheke;;;Susanne Mackeldey e.K.;;"Mo-Fr 08:00-18:00; Sa 09:00-13:00; PH off";yes;12555
+node;1336788980;52.427899000000004;13.5848235;Süd-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-13:00; PH,Su off";yes;12557
+node;1338226878;52.497339100000005;13.5217595;Jumbo Apotheke;;;;;"Mo-Fr 08:30-20:00; Sa 08:30-16:00; PH off";yes;10319
+node;1365702036;52.5424964;13.2388868;Haselhorster Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;13599
+node;1374215630;52.53307499999999;13.4221508;Immanuel Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;10405
+node;1375170411;52.55769699999999;13.2189479;Kiwi Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00; Su,PH off";limited;13587
+node;1397070332;52.4824434;13.3497166;Dominicus Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;10827
+node;1400224784;52.4370757;13.388732;Fritz Apotheke;;;Michael Lindenbacher;;"Mo-Fr 08:30-18:30; Th 08:30-19:00; Sa 08:30-13:30";yes;12107
+node;1413247085;52.536918899999996;13.2672695;Apotheke 97;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:30";yes;13629
+node;1419134521;52.536905699999984;13.268403200000002;Central Apotheke;;;Frau Atanaska Winkler;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";yes;13629
+node;1434256844;52.48859829999999;13.3390663;Apotheke am Bayerischen Platz;;;Helma Heinrici;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";limited;10779
+node;1492336686;52.532136;13.431803;Esmarch Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-13:00";yes;10407
+node;1498608858;52.50607060000001;13.5582187;Apotheke Biesdorf-Süd;;;Gabriele Heyn;;Mo-Sa 09:00-19:00;yes;12683
+node;1504564883;52.5090106;13.451441000000003;Warschauer Apotheke;;;Gisela Brückl;;"Mo-Fr 08:30-14:00,15:00-18:30; Sa 10:30-13:30";yes;10243
+node;1527942471;52.48463879999999;13.4285441;Apotheke Impuls;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;12043
+node;1552051348;52.5260899;13.3875545;MediosApotheke;;;;;Mo-Su 08:00-24:00;yes;10117
+node;1575512027;52.44602629999999;13.329341000000001;Tannenberg Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00; Su,PH 10:00-18:00";yes;12167
+node;1577132742;52.4513152;13.269836;Oskar Helene Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00; Su,PH off";yes;14195
+node;1585171546;52.609731499999995;13.3294059;Fleming Apotheke;;;;;"Mo-Fr 08:30-18:30;Sa 08:30-14:00";yes;13469
+node;1597559553;52.58111799999999;13.402459700000001;Apotheke am Schlosspark;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00; PH off";yes;13156
+node;1617416107;52.42316929999999;13.3137602;aktiv Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-15:00";yes;12207
+node;1617419904;52.426893199999995;13.303666100000001;Apotheke im Schweizer Viertel;;;;;"Mo-Fr 08:30-20:00; Sa 09:00-16:00";yes;12205
+node;1624585364;52.49888030000001;13.4203076;Vital-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-16:00";yes;10999
+node;1628927163;52.5881829;13.428273600000002;Apotheke im Pankeviertel;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";;13127
+node;1632227368;52.417433599999995;13.3059616;Linden Apotheke;;;;;"Mo-Fr 08:30-18:00; Sa 08:30-13:00";yes;12207
+node;1636830086;52.49394360000001;13.4601281;Blaue Apotheke;;;Robert Roggenbuck;;"Mo-Fr 08:30-18:30; Sa 09:30-14:00";yes;12435
+node;1640616159;52.59508199999999;13.3333432;Bären-Apotheke;;;;;"Mo-Fr 08:00-19:30; Sa 08:00-14:30";yes;13437
+node;1654832841;52.436742599999995;13.4564982;Hausapotheke - Vivantes Klinikum Neukölln;;;;;;no;12351
+node;1655132802;52.438510799999996;13.2707693;Sundgauer Apotheke;;;;;;yes;
+node;1659884034;52.54834679999998;13.3562137;Märkische Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-18:00";yes;13353
+node;1663350357;52.51018729999999;13.4511485;BEZIRKSapotheke;;;Melanie Dolfen e. Kfr.;;"Mo-Fr 08:00-20:00; Sa 09:00-18:00";yes;10243
+node;1678448395;52.465285599999994;13.3104944;Forst Apotheke;;;;;"Mo-Fr 08:30-18:00; Sa 08:00-13:00";no;12163
+node;1703401473;52.471767;13.3235696;Apotheke am Schillerplatz;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";no;12161
+node;1704256871;52.3981287;13.3914745;Lichtenrader Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 08:00-18:00";yes;12305
+node;1719664188;52.528622799999994;13.471475400000001;Apotheke am Anton-Saefkow-Platz;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;10369
+node;1721061596;52.43000810000001;13.1949978;Apotheke in Nikolassee;;;;;"Mo-Fr 09:00-18:30; Tu,Th 09:00-19:00; Sa 09:00-13:00";yes;14129
+node;1777151508;52.57083429999999;13.5635073;Apotheke am Stadtrand;;;;;Mo-Fr 08:30-18:30;yes;12689
+node;1782386007;52.41844210000001;13.496804;Zieten Apotheke Rudow;;;Filiallt. Sandra Falkenau;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";yes;12355
+node;1828707071;52.56031109999999;13.4591942;Rennbahn Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";yes;13086
+node;1833509167;52.4870726;13.2640301;Apotheke am Bahnhof Grunewald;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;14193
+node;1845158730;52.56360229999999;13.3910866;Wollank Apotheke;;;Gisela Poser;;"Mo-Fr 08:00-18:30; Sa 09:00-14:00";no;13359
+node;1863567226;52.532715;13.43824;Schwanen Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";yes;10407
+node;1866461768;52.546193099999996;13.4455087;Ostsee-Apotheke;;;;;Mo-Fr 08:00-19:00;yes;10409
+node;1905963630;52.4987789;13.3248652;Fasanen-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";limited;10719
+node;1906515104;52.4967633;13.3198452;Emser Apotheke;;;;;"Mo,Tu,Th,Fr 09:00-18:00; Sa 09:00-13:00; We 09:00-15:00";yes;10719
+node;1914403852;52.5000244;13.3305311;Ranke-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00; Su,PH off";yes;10719
+node;1914552632;52.497040299999995;13.3234022;Apotheke am Ludwigkirchplatz;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";no;10719
+node;1933362462;52.63603189999999;13.493417600000003;Viereck Apotheke;;;;;Mo-Fr 08:00-19:00, Sa 08:00-13:00;yes;13125
+node;1948961324;52.518856;13.2898547;Charlotten-Apotheke;;;;;Mo-Fr 08:30-18:30, Sa 08:30-13:30;yes;
+node;1948961329;52.51524890000001;13.290931;Falken-Apotheke;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-13:30";no;14059
+node;1963129662;52.467406100000005;13.4318149;Atoll-Apotheke;;;C. Reiners e.K.;;Mo-Fr 09:00-19:00;yes;12051
+node;2013009698;52.49513319999999;13.4204287;Cottbusserdamm Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-15:00";yes;
+node;2018710520;52.42571569999999;13.4838189;Ibis Apotheke;;;;;Mo-Fr 08:30-18:30, Sa 08:30-13:00;yes;12357
+node;2026247343;52.52472219999999;13.5580924;Adler Apotheke;;;;;"Mo-We 09:00-19:00; Th-Sa 09:00-20:00;Su off";yes;
+node;2026466974;52.5345031;13.5521929;Abacus Apotheke;;;;;;;
+node;2038240175;52.521151599999996;13.5874121;Sanimedius-Apotheke im Spreecenter;;;Ronald Clasen;;"Mo-Fr 08:00-19:00, Sa 08:00-16:00; PH off";yes;12619
+node;2039162001;52.42279789999999;13.4754642;Apotheke Wutzky-Center;;;;;"Mo-Fr 08:30-19:00; Sa 08:00-16:00";yes;
+node;2046807703;52.57306890000001;13.504904100000001;Wartenberger Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-13:00";limited;13059
+node;2098147261;52.44675449999999;13.3418127;Doc Maier;;;;;"Mo-Sa 08:30-19:00; Su 08:30-14:00";yes;12247
+node;2098221272;52.44810269999999;13.3397351;Markus Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00";yes;12167
+node;2110613369;52.530257099999986;13.335932700000003;Oldenburger Apotheke;;;Christian Milhahn;;"Mo,Th 08:30-19:00; Tu,We,Fr 08:30-18:30; Sa 08:30-13:00";yes;10551
+node;2139861333;52.4996926;13.3125891;Meine Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";yes;10707
+node;2169170618;52.5368301;13.2024674;Preussen Apotheke Spandau;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-15:00; Su,PH off";yes;13597
+node;2181178545;52.506761000000004;13.398262;Linden Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:30-13:00";yes;
+node;2251295178;52.50940330000001;13.2223693;Masuren-Apotheke OHG;;;Homam Rasheed, Dr. Fadi Mansoor;;;yes;14055
+node;2273462199;52.568490000000004;13.5108472;easyApotheke;;easyApotheke;;;;yes;13059
+node;2274239284;52.5688682;13.5162437;Vitalis Apotheke;;;;;Mo-Fr 08:00-19:00, Sa 08:00-13:00;yes;
+node;2288127751;52.52435739999999;13.3522408;Moabiter Apotheke;;;;;"Mo-Fr 08:00-18:30, Sa 08:00-14:00; PH off";no;10559
+node;2320532525;52.45312859999999;13.1422529;Havelland-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;14089
+node;2320629344;52.5035594;13.3444884;Apotheke am Wittenbergplatz;;;;;Mo-Fr 08:30-18:30;yes;10787
+node;2325407968;52.4684978;13.4427459;Dafne-Apotheke;;;;;Mo-Sa 09:00-20:30;yes;12055
+node;2423122288;52.6065358;13.3192004;Octopus Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-13:00";;13469
+node;2424327600;52.476628700000006;13.6007627;Süd-Apotheke;;;Heike Steinhausen;;"Mo-Fr 08:00-18:30, Sa 08:00-12:30; PH off";yes;12623
+node;2429162139;52.56963359999999;13.3297842;Löwen Apotheke;;;;;Mo,Tu,Th,Fr 08:30-18:30, We 08:30-18:00, Sa 08:30-14:00;limited;13403
+node;2439759182;52.5101677;13.272480700000001;Pluspunkt Apotheke Charlottenburg;;;;;"Mo-Fr 08:30-19:00; Sa 09:30-16:00";limited;14052
+node;2445456645;52.48665709999998;13.3215081;Sylter Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";limited;10715
+node;2476268050;52.47884100000001;13.3299374;Blitz Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";yes;10715
+node;2484338009;52.4835661;13.4358446;Sonnenapotheke;;;Mohammed El Azouzi;;"Mo-Fr 08:30-19:00; Sa 09:00-14:00";yes;12045
+node;2496651331;52.4902187;13.3870554;Kreuzberg Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-14:00";limited;10961
+node;2516120286;52.55043189999999;13.4597629;Flora-Apotheke seit 1880;;;;;Mo-Fr 08:00-19:00, Sa 09:00-13:00;no;13088
+node;2541179150;52.476208199999995;13.4391375;Apotheke Zum Elefanten;;;;;"Mo-Fr 08:30-19:30; Sa 09:00-18:00";no;12043
+node;2557710789;52.5253262;13.342000000000002;Spree-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;10555
+node;2638963983;52.483106600000006;13.3826359;Richthofen-Apotheke;;;;;"Sa 08:30-14:00; Mo-Fr 08:00-18:30";yes;12101
+node;2713665583;52.511709399999994;13.3046182;Apotheke im Bismarck-Karree;;;;;Mo-Fr 08:00-19:00;yes;10627
+node;2717366804;52.4523689;13.3335365;Stadtpark-Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-14:00";no;12167
+node;2779341569;52.498514699999994;13.317788;Saint Charles Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-16:00";limited;10707
+node;2782835460;52.6078978;13.3255639;Sanitas Apotheke;;;;;"Mo-Fr 08:30-20:00; Sa 09:00-20:00";yes;13469
+node;2796710201;52.5221812;13.402481300000002;Apotheke Hackesches Quartier;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;10178
+node;2820029176;52.43874160000001;13.5506904;Apotheke an der Alten Schule;;;Stephan Liebreich e.K.;;"Mo-Fr 08:00-19:30; Sa 08:00-15:00";no;12489
+node;2829271312;52.55379249999999;13.3593721;Regenbogen Apotheke;;;Stefan Rezepa e.K;;"Mo-Tu,Th-Fr 08:30-19:00; We 08:30-15:00";yes;13347
+node;2857712871;52.534761799999984;13.3977794;Achat Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:30-13:30";yes;10115
+node;2864467602;52.424585900000004;13.4360037;Post-Apotheke Buckow;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;
+node;2864491450;52.423100299999994;13.435689300000002;Apotheke Alt-Buckow;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00";yes;
+node;2867498526;52.4205157;13.4273954;Gertrauden Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";yes;
+node;2872185601;52.532346499999996;13.197530400000002;Kloster-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-13:00; Su,PH off";yes;13581
+node;2917786907;52.5160627;13.261601600000002;Apotheke am Steubenplatz;;;;;"Mo-Fr 09:00-18:30; Sa 09:00-13:00";;14052
+node;2952546845;52.57035960000001;13.3612245;Neue Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:30; Su off";no;
+node;2952573359;52.56676259999999;13.3630766;Residenz Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";no;
+node;2969309057;52.4549833;13.1446817;Märkische Apotheke Kladow;;;;;"Mo-Th 08:30-19:00; We,Fr 08:30-18:30; Sa 08:30-14:00";yes;14089
+node;2998135448;52.44055879999999;13.5939645;Amtsfeld-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-12:00";yes;12559
+node;3012143573;52.46440700000001;13.5138972;Falken-Apotheke;;;Ute Nitzer;;"Mo-Fr 08:00-18:30; Sa 08:30-13:00";no;12459
+node;3041745938;52.4604721;13.3763073;Manteuffel-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;12103
+node;3045761935;52.57451840000001;13.509401700000002;Amsel-Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 08:00-15:00";;13059
+node;3072343433;52.49524789999999;13.341068100000001;Apotheke am Viktoria-Luise-Platz;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";yes;10777
+node;3080747241;52.63432559999998;13.494385300000001;Ginkko-Apotheke;;;;;Mo-Fr 08:00-19:30;yes;13125
+node;3089158088;52.61691590000001;13.3070697;Leuchtturm Apotheke;;;Claudia Spieß e.K.;;"Mo-Fr 08:00-19:00, Sa 08:30-14:00;Su,PH off";yes;13467
+node;3112851447;52.63483769999999;13.4955488;Schlosspark-Apotheke;;;;;Mo-Fr 08:00-19:00, Sa 09:00-15:00;yes;13125
+node;3118107216;52.519174799999995;13.5645435;Apotheke am ukb;;;;;Mo-Fr 08:00-19:00, Sa 09:00-13:00;yes;
+node;3157838594;52.46720359999999;13.342445000000001;Apotheke zum Zirkel;;;Jürgen Drescher;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";no;12157
+node;3157917186;52.47133959999999;13.334733600000002;Lauter Apotheke;;;Anna Fredrich e.K.;;"Mo-Fr 09:00-18:30; Sa 09:00-14:00";yes;12159
+node;3167654650;52.487533299999996;13.425615100000002;Apotheke am Hermannplatz;;;;;"Mo,Tu,Th,Fr 08:30-19:00; We 08:30-18:00; Sa 09:00-14:00";limited;
+node;3206454429;52.5912527;13.28343;Karolinen Apotheke;;;Herr S. Stoof;;"Mo,Tu,Th 08:30-19:00; We,Fr 08:30-18:30";yes;13507
+node;3216711374;52.499860500000004;13.4247979;Eick Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-15:00";no;10997
+node;3229138232;52.4622982;13.3262168;Diana Apotheke;;;;;"Sa 09:00-19:00; Mo-Fr 08:30-19:30; Su,PH off";yes;12163
+node;3300157792;52.616322;13.4855923;Karow Apotheke;;;;;;;13125
+node;3307700070;52.54268739999999;13.4258787;Elisabeth Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;10405
+node;3310052861;52.5299308;13.4017313;Apotheke Rosenthaler Platz;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-18:00";yes;10119
+node;3310698935;52.5806283;13.4237469;Apotheke an der Galenusstraße;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-13:00";;13187
+node;3328474346;52.61197169999999;13.4742827;Birken-Apotheke Karow;;;;;"Mo,Tu,Th 08:00-18:30; We,Fr 08:00-18:00; Sa 08:30-13:00";no;13125
+node;3331787468;52.5196854;13.387447500000002;Aschenbachs Apotheke;;;;;"Mo-Fr 07:00-20:00; Sa 10:00-17:00";yes;10117
+node;3334327193;52.526505;13.3417528;Apotheke 4.0;;;Apotheken im Center;;Mo-Sa 08:00-20:00;yes;10551
+node;3337674441;52.5233862;13.299693;Kristall Apotheke;;;Kathrin Wernecke e.Kfr.;;Mo-Fr 08:30-18:30;no;10589
+node;3337738729;52.5390832;13.2994523;Apotheke am Heckerdamm;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:30";;13627
+node;3337776414;52.549283100000004;13.2003621;Eva-Apotheke;;;;;"Mo 08:30-18:30; Sa 09:00-13:30";no;13585
+node;3338623569;52.521277600000005;13.1854103;Apotheke Wilhelmstraße;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su,PH off";yes;13593
+node;3338651114;52.40297039999999;13.5240121;Gesundheits-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00";yes;12524
+node;3339491292;52.6092923;13.335399;Titisee Apotheke;;;;;"Mo-Fr 08:30-18:00; Sa 08:30-13:00";yes;13469
+node;3340079413;52.589433799999995;13.3346308;Oran-Apotheke;;;;;"Mo 08:00-18:30;Tu 08:00-19:30;We 08:00-18:30;Th 08:00-19:30;Fr 08:00-18:30;Sa 08:00-13:00";yes;13437
+node;3341588831;52.557857500000004;13.3787231;Kolonie-Apotheke;;;Ahmed Aziz;;"Mo-Fr 08:30-19:00; Sa 09:00-13:00";;13359
+node;3350477701;52.54837399999999;13.3887526;Nordkreuz Apotheke;;;Ling Girgsdies e.K.;;"Mo-Fr 08:00-20:00; Su 10:00-16:00; Sa 09:00-19:00";yes;13357
+node;3353191483;52.4576052;13.3197716;Berlinda Apotheke;;;;;"Mo-Fr 09:00-20:00; Sa 10:00-20:00";yes;12163
+node;3353229504;52.567325999999994;13.4108465;MediosApotheke;;;;;"Sa 09:00-16:00; Mo-Fr 08:00-19:00";yes;13187
+node;3353236089;52.5334895;13.1975602;Arcaden-Apotheke;;;;;"Mo-Fr 09:00+; Sa 10:00+";yes;
+node;3353252595;52.456062999999986;13.3862617;Arcaden-Apotheke;;;;;"Mo-Fr 09:00-20:00; Sa 10:00-20:00";yes;12099
+node;3353551041;52.48953890000001;13.3888023;Sky Apotheke Kreuzberg;;;;;"Mo-Sa 08:00-22:30; Su 10:00-22:30";yes;10961
+node;3354050334;52.47210040000001;13.3275938;Friedrich-Wilhelm Apotheke;;;;;"Sa 09:00-13:00; Mo-Fr 08:30-18:30";limited;12161
+node;3357535140;52.53619029999999;13.418232899999998;Kollwitz-Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-16:00";yes;
+node;3374665796;52.54386139999999;13.3446673;Krankenhaus-Apotheke;;;;;"Mo-Fr 07:30-17:00; Sa 09:00-12:00";;
+node;3411987196;52.456587600000006;13.3754259;Wittekind-Apotheke am Attilaplatz;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;12103
+node;3446123445;52.5323503;13.3968456;Sophien-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00";yes;10115
+node;3472167668;52.4939199;13.353605900000002;Apotheke Goltzstraße;;;Apotheker David Bekerman e.K.;;"Mo-Fr 09:00-19:00; Sa 09:00-15:00";yes;10781
+node;3556800140;52.5015768;13.3249245;Fontane-Apotheke;;;Milena Dolgoj;;"Mo-Fr 08:30-19:00; Sa 09:30-16:00";no;10719
+node;3625376503;52.46368799999999;13.3261596;Titania Apotheke;;;Apothekerin Sonja Lessing e. K.;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";no;12163
+node;3632641123;52.484362399999995;13.3533655;Feurig-Apotheke;;;Konstantin Lamboy;;"Sa 09:00-14:00; Mo-Fr 08:30-19:00";yes;10827
+node;3632641432;52.4885088;13.3588471;Pommern Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";yes;10827
+node;3644288801;52.4440241;13.5671809;Schloss Apotheke;;;Dagmar Wilhelm e.Kfr.;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00; Su off";no;12557
+node;3652905896;52.482749999999996;13.5270224;Rheinstein-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-14:00";yes;10318
+node;3662929427;52.46822749999999;13.3418488;Cranach Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;12157
+node;3666540067;52.49479149999999;13.3384366;Roland Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";yes;10777
+node;3675973919;52.50064079999999;13.330649100000002;Apotheke in der Metropole;;;;;"Mo-Fr 08:30-19:00; Sa-Su,PH off";yes;10719
+node;3678881033;52.5045271;13.3317185;Apotheke am Zoo;;;;;"Mo-Fr 08:30-22:30; Sa 09:00-16:00";yes;10623
+node;3686215389;52.4659153;13.4870512;Mörike Apotheke;;;Lars Rieck e.K.;;"Mo-Fr 08:00-19:30; Sa 08:00-14:00";yes;12437
+node;3727826475;52.5328339;13.4286374;Greifswalder Apotheke;;;;;"Mo-Fr 08:00-19:30; Sa 09:00-14:00";limited;
+node;3770254015;52.497400899999995;13.5197847;Apotheke am Bärenschaufenster;;;;;Mo-Fr 08:30-18:30;yes;10319
+node;3772676294;52.5649398;13.5066256;Pluspunkt Apotheke im Linden-Center;;;;;;yes;13051
+node;3775184617;52.486410400000004;13.4299259;Pannier-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-15:00";yes;
+node;3803786798;52.4598672;13.5798681;Apotheke im Gesundheitsforum Köpenick;;;;;"Mo,Tu,Th,Fr 08:00-18:00; We 08:00-14:00";yes;12555
+node;3826013963;52.498484699999985;13.3508484;Magnus Apotheke;;;;;"Mo-Fr 08:30-20:00; Sa 09:00-16:00";yes;10777
+node;3826455882;52.499350299999996;13.3522231;Quartier Apotheke Nolleturm;;;;;"Mo-Fr 08:30-20:00; Sa 09:00-17:00";yes;10777
+node;3826455892;52.500298;13.3489734;Vida Apotheke;;;Jhonny Jimenez Pinto;;"Mo-Fr 08:30-19:00; Sa 09:00-16:00";limited;10787
+node;3834271596;52.50276470000001;13.3665376;Humboldt-Apotheke;;;;;Mo-Fr 08:30-18:00, Sa 08:30-13:00;no;10785
+node;3844572789;52.48838009999999;13.3490721;St. Annen Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";limited;10823
+node;3859397154;52.49860100000001;13.3544313;Quartier Apotheke Maaßenstraße;;;Quartier Apotheke Nollendorfplatz e.K., Kai Uwe Wilken-Prozesky;;"Mo-Fr 08:30-20:00; Sa 09:00-20:00";yes;10777
+node;3861762721;52.5027976;13.3197952;Hermes-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-15:00";limited;10623
+node;3883143867;52.46185679999999;13.5171942;Sonnen-Apotheke;;;Annette Arendt;;"Mo-Fr 08:00-19:00; Sa 08:30-13:00";no;12459
+node;3883215153;52.4638103;13.5184661;Kant - Apotheke;;;Christine Kempfert;;"Mo-Fr 08:00-18:30; Sa 08:00-12:30";no;12459
+node;3914041314;52.45105229999999;13.3356849;Sedan Apotheke;;;Hans-Christian Milhahn;;Mo-Fr 09:00-18:30, Sa 09:00-13:00;yes;12167
+node;3941585864;52.54275470000001;13.3929225;Jasmin Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";limited;13355
+node;3978727083;52.4522616;13.5867921;Pharmland;;;;;Mo-Sa 09:00-19:00;yes;
+node;3987051088;52.5574272;13.5705133;Casana-Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00";yes;12687
+node;4010310541;52.53026319999999;13.620744600000002;Sonnenhut Apotheke;;;Katrin Paul e. Kfr.;;"Mo-Fr 08:00-18:30,Sa 08:30-13:00; PH off";;12627
+node;4116109275;52.544134699999994;13.5484221;easyApotheke Marzahn;;easyApotheke;;;"Mo,Tu,Th,Fr 08:00-18:30; Sa 08:00-13:00; We 08:00-15:00";yes;
+node;4119531056;52.4885571;13.4538009;Bären Apotheke Treptow;;;;;"Mo-Fr 08:00-18:30; Sa 08:30-13:00";;12435
+node;4197401453;52.5506141;13.385108000000002;Die Herz Apotheke 12;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";yes;
+node;4221018789;52.5376932;13.6022698;Apotheke Helle Mitte;;;Heike Häring e.K.;;"Mo-Fr 08:00-19:00, Sa 08:00-14:00; PH off";yes;12627
+node;4234162689;52.54872290000001;13.3544811;Sky Apotheke;;;;;"Mo-Sa 08:00-22:30; Su,PH 10:00-22:30";yes;13353
+node;4235016190;52.53691500000001;13.6028472;Grüne Apotheke;;;;;"Mo,Tu,Th,Fr 09:00-18:00, We 09:00-14:00; PH off";;12627
+node;4318602145;52.519142099999996;13.197578;Melanchthon Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00";yes;
+node;4347330563;52.500640000000004;13.3075874;Apotheke am Adenauerplatz;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-16:00";yes;
+node;4365384392;52.59376489999999;13.4607566;Löwenburg-Apotheke;;;;;"Mo-Fr 08:00-19:30; Sa 08:30-14:00; Su,PH off";yes;13129
+node;4381928183;52.47968089999999;13.3276877;Apotheke am Bundesplatz;;;Michaela Kröger;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;10715
+node;4396193589;52.41256750000001;13.660795;Müggel-Apotheke;;Mika Apotheken;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";yes;
+node;4396385781;52.4586221;13.3840737;Apotheke am T-Damm;;;Pinar Toprak;;Mo-Fr 08:30-19:30, Sa 08:30-16:00;limited;12099
+node;4413004968;52.5651319;13.324363;Rosen-Apotheke;;;;;"Mo,Tu,Th,Fr 09:00-18:30; We 09:00-18:00; Sa 09:00-13:00";;
+node;4436482370;52.5529761;13.3801354;Die Herz Apotheke 32;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";yes;13357
+node;4439765092;52.634385699999996;13.4943757;Drive In;;;;;"Mo-Fr 07:30-20:00; Sa 07:30-18:00";yes;
+node;4485201590;52.3943701;13.410495;Apotheke Alt-Lichtenrade;;;;;"Mo,Tu,Th 08:00-19:00; We,Fr 08:00-18:30; Sa 08:00-14:00";yes;12309
+node;4508100704;52.4497048;13.3478529;Südend-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";no;
+node;4514495946;52.553736999999984;13.4751797;Falken-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-13:00";;
+node;4580235141;52.56737999999999;13.3621478;easyApotheke Residenzstraße;;easyApotheke;;;"Mo-Fr 08:00-19:00; Sa 09:00-15:00";yes;13409
+node;4590302593;52.44958410000001;13.2694016;Bärenapotheke;;;;;;yes;14195
+node;4590578897;52.43155459999999;13.715511;Schneemann's Apotheke Rahnsdorf;;;;;Mo-Fr 08:30-18:00;yes;12589
+node;4630466562;52.5662533;13.3456239;Wilhelm-Tell-Apotheke;;;;;Mo-Fr 08:00-18:30, Sa 08:00-14:00;limited;
+node;4630466565;52.567827399999985;13.351489900000002;Primus-Apotheke;;;;;;;
+node;4656560689;52.467232;13.3082149;Zwilling Apotheke;;;R. H. Scheer;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";no;
+node;4682866291;52.5290131;13.4566633;Haus Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 08:00-16:00; PH off";yes;10407
+node;4715153492;52.45446019999999;13.6254184;Rathaus-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;12587
+node;4737978945;52.5520193;13.3487888;Kleo Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-14:30";yes;13349
+node;4767441824;52.5292971;13.592642300000001;Sanimedius-Apotheke im Corso;;;;;;yes;12619
+node;4936116186;52.54632749999999;13.5924702;Alte Hellersdorfer;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";;
+node;4936408725;52.387047499999994;13.4092711;puls Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00; Su,PH off";yes;12307
+node;4957605786;52.591988799999996;13.382971400000002;Kastanienaphotheke;;;;;;;13158
+node;5099191724;52.503554799999996;13.3351723;Apotheke des Westens;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-18:00; Su,PH off";yes;10789
+node;5136059327;52.50149290000001;13.320417;Apotheke am Kurfürstendamm;;;;;"Mo-Fr 09:00-20:00; Sa 09:00-19:00";yes;10719
+node;5168728119;52.58694839999999;13.3682051;Edelweiss Apotheke;;Linden Apotheken;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00; Su,PH off";yes;13158
+node;5181703340;52.516327999999994;13.3091043;Königliche Hof-Apotheke;;;Dr. Sabine Maria Knoll-Schütze;;"Mo-Fr 09:00-19:00; Sa 09:00-14:00; Su,PH off";yes;10585
+node;5244950366;52.5608476;13.3688276;Tilia Apotheke;;;;;Mo-Fr 09:00-19:00, Sa 09:00-12:00;yes;
+node;5266816861;52.5531267;13.4674421;Apotheke am Weißen See;;;René Rogge;;Mo-Fr 08:30-18:00;yes;13088
+node;5381166353;52.4564723;13.5107243;Kiez-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-13:00; Su,PH off";yes;12439
+node;5471345775;52.5609831;13.422458;Center Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00";;
+node;5505144605;52.47974630000001;13.3265646;Thüringer Apotheke;;;Anja Schmitt;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";yes;10715
+node;5558763418;52.416739199999995;13.4961631;Kloster-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-16:00";;
+node;5570687529;52.53364429999999;13.6093932;Linden-Apotheke;;;Jonny Neumann;;"Mo-Fr 08:00-18:30, Sa 09:00-12:30; PH off";;12627
+node;5617991157;52.4852031;13.362709400000002;Zedern-Apotheke;;;Nuriye Örs-Reppert e.Kfr.;;"Mo-Fr 08:00-18:30; Sa 08:30-13:00";;10829
+node;5777420980;52.5409918;13.4135467;Schönhauser Apotheke;;;Nico Daniel Reinold;;"Mo-Fr 08:00-20:00; Sa 09:30-16:30";yes;10435
+node;5838129619;52.46381259999999;13.3449085;Apotheke im Polikum Friedenau;;;Astrid Scherer;;Mo-Fr 08:00-20:00;yes;12157
+node;5971003197;52.52863709999999;13.1918731;Die Herz Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 09:00-14:00";yes;13581
+node;6006371223;52.53534960000001;13.4355276;Lorbeer-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-20:00; Su 10:00-20:00";yes;10407
+node;6143046477;52.50684769999999;13.3736216;Pluspunkt Apotheke Potsdamer Platz;;;;;"Mo-Fr 09:00-19:00; Sa 10:00-19:00; PH,Su off";yes;
+node;6200110157;52.5464133;13.4974134;Adler-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";yes;13055
+node;6254464585;52.501129399999996;13.340043;Apotheke im KaDeWe;;;;;;;
+node;6308903438;52.501785299999995;13.3223333;Bio 7.0 Apotheke;;;Marietta Dubinski e.K.;;"Mo-Fr 08:30-20:00; Sa 09:00-20:00; Su,PH 14:30-18:00";yes;10719
+node;6316429002;52.474018099999995;13.3379088;Stier-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";yes;12159
+node;6501792388;52.5622445;13.356749400000002;Am Schäfersee;;;Khosro Momen Esnaashari;;"Mo-Fr 08:30-18:30; Sa 08:00-13:00";;13407
+node;6510008627;52.533959199999984;13.379111500000002;Feuerland-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-16:00";yes;10115
+node;6518240976;52.444441399999995;13.3999635;OLMS-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:00";no;12109
+node;6939573755;52.4209973;13.5780562;Apotheke an der Dahme;;;;;"Mo-Fr 08:00-18:30; Sa 08:30-13:00; PH closed";yes;12527
+node;7039503416;52.47799160000001;13.4257337;Die City Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 10:00-18:00";;12049
+node;7072465637;52.50626020000001;13.6130564;Neumann Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-18:00; PH off";yes;12623
+node;7090489961;52.4938077;13.5073306;Dolgensee-Apotheke;;;Sabine Fischer e.Kfr;;"Mo-Fr 08:00-18:30; Sa 08:00-12:30; Su,PH off";yes;10319
+node;7093679841;52.553321100000005;13.4343492;Reseda-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";no;
+node;7223008667;52.41467279999999;13.3473596;Burg-Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-13:30";no;
+node;7235438319;52.5609423;13.4995745;Schneemanns Apotheke;;;Carolin und Stefanie Schneemann;;Mo-Fr 09:00-19:00, Sa 09:00-16:00;;13051
+node;7627061713;52.5371206;13.204226600000002;Fontane Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;
+node;7723893754;52.48817529999999;13.340596400000003;Unsere Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-14:00";;10779
+node;7822423712;52.5459056;13.428558200000001;Herzpunkt Apotheke;;;;;"Mo-Th 08:00-19:00; Fr 08:00-18:30; Sa 09:00-14:00";yes;
+node;7829177030;52.52183839999999;13.1632186;Zentrum Apotheke;;;Hans-Jürgen Bracht e.K.;;"Mo-Fr 08:30-19:00; Sa 08:30-14:00; PH off";yes;13593
+node;7843356143;52.5099924;13.3813001;Apotheke am Leipziger Platz;;;;;"Mo-Fr 09:00-20:00; Sa 10:00-20:00";yes;
+node;7858528547;52.58467710000001;13.2289448;Falken-Apotheke;;;;;;;13505
+node;7887845846;52.51454989999999;13.4757696;Apotheke im Ring-Center II;;;;;"Mo-Sa 09:00-20:00; PH off";yes;10365
+node;7924001320;52.505316999999984;13.295222000000003;Cäcilien Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-14:00";no;14057
+node;7951875987;52.4990942;13.4404067;Fürst Bismarck Apotheke;;;Ilka Stamp;;"Mo-Fr 08:00-18:30; Sa 08:30-14:00";limited;10997
+node;8139335201;52.53699499999998;13.6204854;Löwenzahn Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";yes;12627
+node;8463977955;52.5702396;13.495486400000003;Löwenzahn-Apotheke;;;;;;;13051
+node;8464152653;52.564696899999994;13.5711546;Känguruh-Apotheke;;;;;;;12689
+node;8464152657;52.56849059999999;13.5686949;Atrium-Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-13:00";;
+node;8668129617;52.548696899999996;13.4286748;Rialto;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-14:00";yes;
+node;8761696565;52.43307550000001;13.2597431;Zehlendorf Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 09:30-15:30";yes;14169
+node;9048798363;52.48189180000001;13.4318468;easyApotheke Neukölln Arcaden;;easyApotheke;;;"Mo-Fr 09:00-20:00; Sa 10:00-20:00; Su,PH off";;12043
+node;9665677325;52.46824649999999;13.3852028;Pelikan Discount Apotheke;;;;;"Mo,Tu,Th 08:30-19:00; We,Fr 08:30-18:30; Sa 09:00-15:00";yes;12099
+node;9705828231;52.476488499999995;13.2887772;Grüne Apotheke Schmargendorf;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";;14199
+node;9799003817;52.53409329999999;13.5380235;Bromelia Apotheke;;;;;"Mo-Fr 09:00-19:00; Sa 08:00-14:00; PH,Su off";yes;12681
+node;9818005937;52.521879;13.1620771;Apotheke Heerstraße-Nord;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:30";;13593
+node;9861117952;52.41531340000001;13.4030883;Panda-Apotheke;;;;;"Mo,Tu,Th 08:00-19:00; We,Fr 08:00-18:30; Sa 08:00-14:00";;12349
+node;9901787917;52.564237199999994;13.3284535;Apotheke am Kutschi;;;;;"Mo-Fr 08:00-19:00; Sa 09:00-14:00";yes;13403
+node;10018043153;52.52568899999999;13.4222821;City Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00";yes;10249
+node;10033057617;52.60525690000001;13.4323738;Buchholzer Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";;13127
+node;10109657661;52.49384980000001;13.3326554;Prager Apotheke;;;Dr. Goetz Krauter;;Mo-Fr 09:00-18:00 , Sa 09:00-14:00;yes;10779
+node;10658455542;52.540412;13.3948502;+1 Apotheke;;;Mayada Al-Hashimi e.K.;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";yes;13355
+node;10717290064;52.5536278;13.4507454;Weissenseer Apotheke;;;Marco Sliwa;;"Mo,Tu,Th 08:00-19:00; We,Fr 08:00-18:30; Sa 09:00-13:00";yes;
+node;10804876421;52.4411922;13.6889974;;;;;;;;
+node;10982679274;52.599240099999996;13.3549158;easy Apotheke;;easyApotheke;;;;;
+node;10983944860;52.597978;13.3557529;Großkreuz-Apotheke;;;;;Mo-Sa 09:00-20:00;yes;
+node;10983962574;52.59753899999999;13.3557984;Äskulap-Apotheke;;;;;"Mo-Fr 08:30-20:00; Sa 08:30-16:00";;
+node;11004092124;52.4169598;13.4375051;Buckower Apotheke;;;;;Mo-Fr 08:30-18:30;yes;12349
+node;11078666918;52.508227299999994;13.479879900000002;Friedrichsberg-Apotheke;;;;;"Mo-Fr 08:30-19:00; Sa 08:30-13:00";yes;10365
+node;11260371583;52.54166259999999;13.5641461;Alt Marzahner Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-13:00";;
+node;11418681907;52.5261333;13.5341455;Brücken Apotheke;;;Apothekerin Christine Marsitzky;;Mo-Fr 08:00-18:30;;12681
+node;11565459167;52.50107369999999;13.3586243;easyApotheke am Schoenegarten;;easyApotheke;;;;;10785
+node;11589912368;52.537249799999984;13.5885574;Kienberg-Apotheke;;;;;;;12629
+node;11778497232;52.512759900000006;13.4962174;Oskar Ziethen Apotheke;;;;;Mo-Fr 09:00-18:00;;10365
+node;11811875867;52.52812269999999;13.5699477;Wuhletal Apotheke;;;;;"Mo-Fr 08:00-19:00; Sa 08:00-14:00";yes;
+node;12277590806;52.409648399999995;13.4042874;Apotheke am Lichtenrader Damm;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-13:00";yes;
+node;12872855271;52.4349834;13.3899132;Apotheke zum Stift;;;;;"Mo-Fr 08:30-18:30; Sa 08:30-14:00";;
+node;13362230689;52.431546099999984;13.5830413;Flieder-Apotheke;;;;;"Mo-Fr 07:30-19:00; Sa 08:00-13:00";;12557
+node;13483929851;52.549954400000004;13.3902549;Premium Apotheke;;;;;;;
+node;13504120897;52.631144400000004;13.5115575;;;;;;;;
+node;13727680084;52.544202799999994;13.5458728;PLUSPUNKT-APOTHEKE im Eastgate;;;;;"Mo-Fr 08:30-19:00; Sa 09:00-19:00";;12679
+node;13917085795;52.589624199999996;13.284466000000002;Apotheke im Tegel-Quartier;;;;;;;13507
+node;14100866337;52.49973469999999;13.4448743;Palmen-Apotheke;;;Christiane Koch;;"Mo-Fr 09:00-18:30; Sa 11:00-13:00";no;10997
+node;14246854886;52.56443679999999;13.4432687;Asavita Apotheke;;;Konstantin Primbas;;"Mo-Fr 09:00 -13:00; 15:00 -18:00";;13089
+way;26323278;52.44600940085519;13.447319445870267;Hufeisen-Apotheke;;;;;Mo-Fr 08:30-13:00, Mo,Tu,Th,Fr 14:00-18:30;limited;12359
+way;32367124;52.508882551299415;13.323180003432826;Lilas Apotheke;;;;;"Mo-Fr 08:30-18:30; Sa 09:00-14:00";yes;10623
+way;59806041;52.52558101368772;13.369561889658835;Apotheke im Berliner Hauptbahnhof;;;;;Mo-Su 07:00-21:00;yes;10557
+way;135737898;52.517962509877215;13.169606802920482;Nikolai Apotheke;;;;;"Mo-Fr 09:00-18:00; Sa 09:00-13:00; PH off";yes;13593
+way;192889139;52.43402434482107;13.341179020306235;Marien-Apotheke;;;;;"Mo-Fr 08:00-18:30; Sa 08:00-13:00";;12247
+way;337165575;52.510008616260535;13.4338175342823;Bahnhof-Apotheke Friedrichshain;;;;customers;"Mo-Sa 08:00-20:00; Su 10:00-18:00";yes;10243
+way;372016529;52.415255806607696;13.49672311516558;Condor Apotheke;;;Matthias Roos e.K.;;"Mo,Tu,Th,Fr 08:30-19:00; We 08:00-18:30; Sa 08:30-14:00";limited;12355
+way;381240714;52.47666290817612;13.364314491668015;Apotheke im Bahnhof Südkreuz;;;;customers;"Mo-Fr 07:00-20:00; Sa 09:00-19:00; Su 10:00-18:00";yes;12101
+way;430955094;52.50955310779404;13.4972967535211;Lichtenberg Apotheke;;;Lukas & Maria Zoschke oHG;;Mo-Sa 08:00-20:00, Su,PH 10:00-16:00;yes;
+way;510479858;52.618411833889965;13.305324651212306;Hirsch-Apotheke;;;Christiane von Dallwitz;;"Mo-Fr 08:30-18:30; Sa 08:30-14:00";yes;13467
+way;739645093;52.50584152580765;13.447149249627724;Arena Apotheke;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-20:00; Su,PH off";yes;
+way;1002286243;52.537391161407186;13.605458722483899;Kastanien Apotheke;;;Sandra Bouvain e.K.;;"Mo-Fr 08:30-19:30; Sa 10:00-19:00";yes;12627
+way;1197629859;52.518968005470484;13.41546375374921;Alexa Apotheke;;;;;"Mo-Fr 09:00-20:00; Sa 10:00-20:00";yes;10179
+way;1208913688;52.51307352178863;13.589777384478298;Prinzen Apotheke;;;Karin Neumann e.K.;;"Mo-Fr 08:00-18:30, Sa 09:00-12:00; PH off";yes;
+way;1410373889;52.528131481778104;13.343673915925276;Apotheke im Schultheiss Quartier;;;Dr. pharm. Edzard Zweydinger, Apotheker e.K.;;Mo-Sa 09:00-20:00;yes;10551
+way;1549105853;52.43826064947289;13.54798551696494;;;;;;;;
+way;1549184507;52.56494221400295;13.506611037311382;Pluspunkt Apotheke;;;;;;;
+way;1555241274;52.58398461079113;13.286376491989593;Apotheke in den Hallen am Borsigturm;;;;;Mo-Sa 09:00-20:00;;13507
