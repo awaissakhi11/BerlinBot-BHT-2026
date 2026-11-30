@@ -66,6 +66,8 @@ p["llm_providers"] = {
     "Custom (OpenAI-compatible, e.g. local Ollama)": {
                  "base_url": "http://localhost:11434/v1",     "model": "llama3.1",
                  "secret": "LLM_API_KEY", "editable_url": True},
+    "Grok (xAI)": {"base_url": "https://api.groq.com/openai/v1", "model": "openai/gpt-oss-120b",
+                 "secret": "XAI_API_KEY", "minimal_params": True},
 }
 p["llm_default"]     = "OpenAI"
 p["llm_max_history"] = 10      # last messages sent to the LLM

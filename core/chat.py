@@ -14,6 +14,7 @@ API key (first match wins):
   3. password field in the sidebar    (kept only in the browser session)
 """
 import os
+from datetime import datetime
 
 import streamlit as st
 
@@ -26,7 +27,14 @@ Rules:
 - The user may have changed the menus since earlier messages: always use the CURRENT data below.
 - OSM is crowd-sourced. When interpreting low values or "gaps", remind the user that mapping quality
   differs between areas and that the data quality report should be considered.
-- Be concise. Answer in the language of the user."""
+- Be concise.
+
+MANDATORY LANGUAGE RULE:
+- Determine the language from the latest user message only.
+- If the latest user message is English, every word of your response must be English.
+- Ignore the language of earlier chat messages and of German place names or dashboard labels.
+- Do not mix languages or switch because the context contains German text.
+"""
 
 
 # =============================================================================
@@ -70,10 +78,20 @@ def _secret(name):
     return os.environ.get(name)
 
 
-def _stream_answer(client, model, messages, max_tokens):
-    """Generator with the text chunks of the answer (for st.write_stream)"""
-    stream = client.chat.completions.create(model=model, messages=messages, stream=True,
-                                            temperature=0.2, max_tokens=max_tokens)
+def _stream_answer(client, model, messages, max_tokens, spec):
+    """Generator with the text chunks of the answer (for st.write_stream)."""
+    params = {
+        "model": model,
+        "messages": messages,
+        "stream": True,
+    }
+
+    # Grok may reject OpenAI sampling/length parameters for some models.
+    if not spec.get("minimal_params"):
+        params["temperature"] = 0.2
+        params["max_tokens"] = max_tokens
+
+    stream = client.chat.completions.create(**params)
     for chunk in stream:
         if chunk.choices and chunk.choices[0].delta and chunk.choices[0].delta.content:
             yield chunk.choices[0].delta.content
@@ -85,6 +103,7 @@ def _stream_answer(client, model, messages, max_tokens):
 def render_chat(context, pdict):
     """Chat panel (main area) + LLM settings (sidebar). Call at the end of the app."""
     providers = pdict["llm_providers"]
+    print(f"Providers:{providers}")
 
     # ---- settings in the sidebar -------------------------------------------
     with st.sidebar.expander("Chat assistant (LLM settings)"):
@@ -126,6 +145,10 @@ def render_chat(context, pdict):
     if not question:
         return
 
+    timestamp = datetime.now().isoformat(timespec="seconds")
+    print(f"[{timestamp}] New question | Provider: {provider} | Model: {model}")
+    print(f"[{timestamp}] Question: {question}", flush=True)
+
     st.session_state["chat_messages"].append({"role": "user", "content": question})
     with st.chat_message("user"):
         st.markdown(question)
@@ -138,10 +161,23 @@ def render_chat(context, pdict):
 
     history  = st.session_state["chat_messages"][-pdict["llm_max_history"]:]
     messages = [{"role": "system", "content": SYSTEM_PROMPT + "\n\n" + context}] + history
+
+    # Reinforce language selection for the latest question. This prevents
+    # earlier German assistant messages or German dashboard labels from
+    # overriding the response language.
+    messages.append({
+        "role": "system",
+        "content": (
+            "CURRENT RESPONSE LANGUAGE OVERRIDE: Inspect only the latest user "
+            "message and respond entirely in that language. Do not use the "
+            "language of earlier messages or German labels from the dashboard."
+        ),
+    })
+
     with st.chat_message("assistant"):
         try:
             client = OpenAI(api_key=api_key, base_url=base_url, timeout=60)
-            answer = st.write_stream(_stream_answer(client, model, messages, pdict["llm_max_tokens"]))
+            answer = st.write_stream(_stream_answer(client, model, messages, pdict["llm_max_tokens"], spec))
         except Exception as e:                       # wrong key, no credit, wrong model, network ...
             answer = None
             st.session_state["chat_messages"].pop()      # question stays unanswered -> do not keep it
