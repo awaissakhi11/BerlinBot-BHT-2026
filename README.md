@@ -178,3 +178,57 @@ Team members should continue development through separate Git branches and pull 
 **Submission deadline:** 1 December 2026, 00:00.
 
 **Final deliverables:** GitHub repository link, deployed Streamlit application link, and approximately two-page PDF report.
+
+
+## Advanced Software Engineering Part II — DDD and TDD
+
+### Bounded Contexts
+
+The project introduces four bounded contexts:
+
+- `data_acquisition` — OSM data acquisition
+- `geo_analysis` — Geographic analysis and indicators
+- `visualization` — Map visualization
+- `chat_assistant` — Chatbot functionality
+
+These packages provide an initial structure for future development.
+
+### Domain Refactoring
+
+The `filter_category()` function was moved from
+`core/methods.py` to
+`osm_berlin/geo_analysis/domain/filters.py`.
+
+The original module imports the function to preserve
+compatibility with the existing Streamlit application.
+
+### Running the Application
+
+```bash
+pip install -r requirements.txt
+streamlit run main.py
+```
+
+### Running Tests
+
+Install pytest if necessary:
+
+```bash
+pip install pytest
+```
+
+Run the tests from the project root:
+
+```bash
+python -m pytest -v
+```
+
+The category-filtering test is located at:
+
+`tests/geo_analysis/domain/test_filters.py`
+
+### Documentation
+
+The `docs/` folder contains the project documentation
+index and Event Storming board link.
+  
